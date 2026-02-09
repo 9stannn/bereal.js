@@ -31,7 +31,7 @@ BeReal.get_user_info().then(res => {
   canPost: true,
   canUpdateRegion: true,
   phoneNumber: '+33612345678',
-  biography: "Who is god,
+  biography: "Yo,
   location: 'Here',
   countryCode: 'FR',
   region: 'europe-west',
