@@ -4,11 +4,9 @@
 
 > ~~**Warning** Not updated, W.I.P~~.
 
-# It will not be updated... f*ck Voodoo
+# It will not be updated... Thanks Voodoo...
 
-# If anyone want "bereal.js" from "npm", dm me on discord -> "iamstan"
-
-[![CodeFactor](https://www.codefactor.io/repository/github/natslol/bereal.js/badge)](https://www.codefactor.io/repository/github/natslol/bereal.js)
+[![CodeFactor](https://www.codefactor.io/repository/github/9stannn/bereal.js/badge)](https://www.codefactor.io/repository/github/9stannn/bereal.js)
 
 # Installation 
 
